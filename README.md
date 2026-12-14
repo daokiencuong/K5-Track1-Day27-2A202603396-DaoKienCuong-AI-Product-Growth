@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Đào Kiên Cường
+- Mã học viên: 2A202603396
+- Lớp: K5 - Track 1
+- Bài đã chọn: A · Keeply
 
 | Trạm | Ở đâu |
 |---|---|
@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Giữ chân có ngừng rơi từ D30 đến D60 · XÁM vì chưa có số D60; dự kiến đủ cohort ngày 19/02/2027.
+- Luật chạy đầu tiên: Luật 3, vì L3 = 85,9% doanh thu > ngưỡng đỏ 64,6% trong tháng và top 10% có khoảng 61 payer (cần ≥20).
+- Tôi sẽ KHÔNG: tăng quảng cáo để bù phần lãi gộp bị chi phí AI nhóm dùng nặng ăn mất.

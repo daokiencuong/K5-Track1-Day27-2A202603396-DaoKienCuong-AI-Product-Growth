@@ -1,49 +1,42 @@
 # Trạm 4 · Luật xử lý
 
-Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số vượt mức · **TRONG / TRÊN** bao lâu hoặc bao nhiêu khách · **VÀ** mẫu đủ lớn (khi số dễ nhiễu) · **THÌ** hành động bắt đầu bằng động từ · **KHÔNG THÌ** điều bị cấm.
+Cách làm: [docs/06](../docs/06-tram-4-luat.md). Luật dùng đúng ngưỡng đã ghi ở [3-thresholds.md](3-thresholds.md). Hai luật dựa trên TỰ ĐO chỉ có hiệu lực sau khi baseline của chỉ số được lập và ghi nhận; chưa có baseline thì chưa kích hoạt.
 
-- Chọn 5 chỉ số quan trọng nhất, ưu tiên chỉ số báo sớm; mỗi chỉ số một luật. Ghi `id` ở tiêu đề luật.
-- Ngưỡng trong NẾU lấy từ `3-thresholds.md`.
-- Luật ngừng (vế THÌ bảo bạn dừng một việc đang làm): thêm `⏹` cuối tiêu đề. **Ít nhất 2 luật ⏹.**
-- Vế THÌ không dùng: xem xét, cân nhắc, đánh giá lại, theo dõi thêm.
-- Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
-- Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
+## Luật 1 · L1 ⏹
+- NẾU: L1 thấp hơn 100% baseline retention D30→D60 đã khóa sau hai cohort đầu.
+- TRONG: 2 cohort D30→D60 liên tiếp.
+- VÀ: Mỗi cohort có ít nhất 200 tài khoản đăng ký.
+- THÌ: Dừng tăng paid acquisition trong 3 tuần và phỏng vấn 10 người đã ngừng tạo biên bản để sửa một điểm rơi trong luồng giữ chân.
+- KHÔNG THÌ: Không bù người rời đi bằng cách tăng ngân sách quảng cáo.
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+## Luật 2 · L2 ⏹
+- NẾU: L2 thấp hơn 100% baseline hoàn thành việc có ích ngày đầu đã khóa sau hai cohort đầu.
+- TRONG: 2 cohort đăng ký hằng tuần liên tiếp.
+- VÀ: Mỗi cohort có ít nhất 200 tài khoản mới.
+- THÌ: Tạm dừng mở rộng paid acquisition trong 2 tuần và kiểm thử luồng tạo biên bản đầu tiên với 10 người mới.
+- KHÔNG THÌ: Không mở rộng đối tượng quảng cáo để che tỷ lệ kích hoạt thấp.
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · L3 ⏹
+- NẾU: L3 > 64,6% doanh thu mỗi người trả tiền.
+- TRONG: 1 tháng trọn vẹn.
+- VÀ: Nhóm 10% dùng nặng có ít nhất 20 người trả tiền.
+- THÌ: Dừng model inference đắt cho nhóm dùng nặng và giới hạn usage để đưa L3 về ≤ 64,6%; tách gói sử dụng cao nếu nhóm đó cần thêm lượt.
+- KHÔNG THÌ: Không tăng ngân sách quảng cáo để bù phần lãi gộp AI đang ăn mất.
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 4 · O1 ⏹
+- NẾU: O1 < 5,0% chuyển dùng thử sang trả tiền.
+- TRONG: 2 cohort dùng thử liên tiếp.
+- VÀ: Mỗi cohort có ít nhất 200 tài khoản đến hạn chuyển đổi.
+- THÌ: Dừng paid acquisition diện rộng trong 3 tuần và sửa một bước trong onboarding hoặc paywall dựa trên 10 cuộc phỏng vấn người không chuyển đổi.
+- KHÔNG THÌ: Không giảm giá đại trà để che vấn đề chuyển đổi.
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
-
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 5 · G1 / G2 ⏹
+- NẾU: G1 < 1,0 lần hoặc G2 > 12 tháng.
+- TRONG: 2 lần cập nhật tháng liên tiếp trên cohort trả tiền đã đủ dữ liệu.
+- VÀ: Mỗi lần tính có ít nhất 100 người trả tiền và đã phân bổ chi phí AI miễn phí của cohort.
+- THÌ: Dừng paid acquisition ở kênh có economics âm và chuyển ngân sách sang giữ chân người trả tiền hiện hữu.
+- KHÔNG THÌ: Không tiếp tục chi tiền để thu hồi CAC đã mất hoặc kéo dài cổng chỉ vì đã đầu tư nhiều.
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi giới hạn AI để hạ L3 hoặc O3, O1 không được xuống dưới 5,0% trong 2 cohort dùng thử liên tiếp; nếu xuống dưới mức này thì thu hẹp giới hạn về nhóm dùng nặng trước khi áp dụng rộng.

@@ -4,14 +4,14 @@ Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực t
 
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: Cá nhân tự đăng ký và thanh toán gói tháng Keeply (99.000đ/tháng).
+- Ai dùng: Chính cá nhân trả tiền dùng Keeply để ghi âm cuộc họp và tạo biên bản; người trả tiền và người dùng là cùng một người.
+- Chạm người dùng cuối: Không có bên trung gian; Keeply tiếp xúc trực tiếp với người dùng qua ứng dụng.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2C
+- Câu chốt: Keeply là B2C vì cá nhân tự trả 99.000đ mỗi tháng, chính cá nhân đó dùng ứng dụng để ghi biên bản, và Keeply tiếp xúc trực tiếp với họ không qua bên trung gian.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
@@ -23,9 +23,12 @@ Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Đường giữ chân có ngừng giảm từ ngày 30 đến ngày 60 không? | Chưa đo được, làm được trong 2 tuần | Cần báo cáo cohort theo ngày đăng ký, đo cùng một hành vi có ích ở ngày 30 và ngày 60; cần đủ hai mốc quan sát. |
+| Tỷ lệ người mới làm xong một việc có ích ngay ngày đầu | Đo được hôm nay | Sự kiện đăng ký và tạo biên bản trong analytics của ứng dụng; số tổng hợp thuộc Khối 2 của đề. |
+| Chi phí AI nhóm dùng nặng nhất chia doanh thu mỗi người | Đo được hôm nay | Chi phí AI theo người dùng trong hóa đơn/log inference; giá gói và chi phí nhóm 10% dùng nặng nhất có trong Khối 1. |
+| Tỷ lệ người dùng thử chuyển sang trả tiền | Đo được hôm nay | Sự kiện dùng thử và thanh toán thành công trong analytics/cổng thanh toán; Khối 2 có số tổng hợp, còn benchmark nằm trong slide Day 27. |
+| Tỷ lệ người trả tiền còn trả sau 12 tháng | Chưa đo được, làm được trong 2 tuần | Cần lập báo cáo cohort thuê bao từ hệ thống thanh toán; có thể cài báo cáo trong 2 tuần nhưng phải chờ cohort đủ 12 tháng mới có kết quả. |
+| LTV/CAC | Chưa đo được, làm được trong 2 tuần | CAC và lãi gộp mỗi tháng có trong Khối 1; cần dữ liệu giữ chân theo cohort để ước lượng LTV, rồi cập nhật khi cohort trưởng thành. |
+| Thời gian hoàn vốn CAC | Đo được hôm nay | Ước tính kinh tế đơn vị từ CAC, giá gói và chi phí AI bình quân trong Khối 1; cần phân biệt ước tính với thời gian hoàn vốn quan sát thực tế. |
+
+> Đã đối chiếu bộ B2C trong slide Day 27. Ở Trạm 2 chỉ chọn một tập con phù hợp để theo dõi; không bắt buộc đưa mọi chỉ số kết quả trong slide lên dashboard hằng tuần.

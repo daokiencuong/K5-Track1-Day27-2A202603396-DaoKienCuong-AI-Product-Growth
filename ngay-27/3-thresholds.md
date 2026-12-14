@@ -19,32 +19,32 @@ Cách làm: [docs/05](../docs/05-tram-3-nguong.md). Ngưỡng này được lậ
 
 ### L3
 
-Lãi gộp tháng tối thiểu để hoàn CAC trong 6 tháng = 420.000đ ÷ 6 = 70.000đ.
+420000 ÷ 6 = 70000đ lãi gộp tháng tối thiểu để hoàn CAC trong 6 tháng.
 
-Chi phí AI tối đa ở mức xanh = 99.000đ − 70.000đ = 29.000đ.
+99000 − 70000 = 29000đ là chi phí AI tối đa ở mức xanh.
 
 Tỷ lệ chi phí AI xanh = 29.000đ ÷ 99.000đ ≈ 29,3% doanh thu.
 
-Lãi gộp tháng tại ranh giới hoàn vốn 12 tháng = 420.000đ ÷ 12 = 35.000đ.
+420000 ÷ 12 = 35000đ lãi gộp tháng tại ranh giới hoàn vốn 12 tháng.
 
-Chi phí AI tại ranh giới đỏ = 99.000đ − 35.000đ = 64.000đ; tỷ lệ = 64.000đ ÷ 99.000đ ≈ 64,6%.
+99000 − 35000 = 64000đ chi phí AI tại ranh giới đỏ; 64000 ÷ 99000 ≈ 64,6%.
 
 ### O3
 
-Trần chi phí AI để đạt mục tiêu hoàn vốn 6 tháng = 99.000đ − (420.000đ ÷ 6) = 29.000đ/người trả tiền/tháng.
+99000 − (420000 ÷ 6) = 29000đ là trần chi phí AI để đạt mục tiêu hoàn vốn 6 tháng.
 
-Mốc chi phí AI khiến hoàn vốn chạm 12 tháng = 99.000đ − (420.000đ ÷ 12) = 64.000đ/người trả tiền/tháng.
+99000 − (420000 ÷ 12) = 64000đ là mốc chi phí AI khiến hoàn vốn chạm 12 tháng.
 
 ### G1
 
 Mục tiêu công ty trong bài A = LTV/CAC ≥ 3,0 lần.
 
-Điểm hòa vốn = LTV/CAC 1,0 lần; dưới 1,0 lần thì LTV lãi gộp không bù CAC.
+Điểm hòa vốn = LTV/CAC = CAC ÷ CAC = 420000 ÷ 420000 = 1,0 lần; dưới 1,0 lần thì LTV lãi gộp không bù CAC.
 
 ### G2
 
 Lãi gộp tháng = 99.000đ − 28.000đ = 71.000đ.
 
-Thời gian hoàn vốn ước tính trước khi phân bổ AI của người dùng miễn phí = 420.000đ ÷ 71.000đ ≈ 5,9 tháng.
+420000 ÷ 71000 ≈ 5,9 tháng hoàn vốn cơ sở trước khi phân bổ AI của người dùng miễn phí.
 
 Đây là ước tính sàn của kinh tế đơn vị, chưa phải thời gian hoàn vốn đủ chi phí hoặc quan sát từ cohort thực tế; cần đưa chi phí AI miễn phí vào CAC đầy đủ khi có dữ liệu O2.
